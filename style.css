@@ -1,0 +1,268 @@
+@font-face {
+    font-family: 'semifont';
+    src: url(fonts/BarlowSemiCondensed-Light.ttf);
+}
+.page {
+    display: grid;
+    height: 100vh;
+    width: 1440px;
+    place-content: center; 
+    grid-template-columns: repeat(4,350px);
+    grid-template-rows: repeat(2,350px);
+    background-color: hsl(0, 0%, 81%);
+    grid-template-areas:
+    "daniel-container daniel-container jonathan-container kira-container"
+    "jeanette-container patrick-container patrick-container kira-container";
+    gap: 10px;
+}
+#daniel-container,#jonathan-container,#kira-container,#patrick-container,#jeanette-container{
+border-radius: 16px;
+}
+#daniel-container {
+    grid-area : daniel-container;
+    background-color: hsl(263, 55%, 52%);
+    display: flex;
+    flex-direction: column;
+}
+#jonathan-container{
+     grid-area : jonathan-container;
+    background-color: hsl(224, 10%, 45%);
+    display: flex;
+    flex-direction: column;
+}
+#kira-container{
+    grid-area : kira-container;
+    background-color: white;
+}
+#patrick-container{
+    grid-area: patrick-container;
+    background-color: hsl(219, 29%, 14%);
+}
+#jeanette-container{
+    grid-area:jeanette-container;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+   
+}
+
+.name-daniel-verifi-container {
+    display: flex;
+    flex-direction: column;  
+    padding-left:10px ;
+    color: white;
+     }
+    
+.pic-daniel-container {
+    display: flex;
+    flex-direction: row;  
+    margin-top: 20px;
+    padding: 20px;
+    width: 250px;
+    }
+
+.img-daniel{
+    width: 35px;
+    height: 35px;
+    border-radius: 100%;
+    border: 2px solid hsl(264, 82%, 80%);
+   }
+.text-name{
+font-family: 'semifont';
+font-size: 16px;
+height: 20px;
+width:160px
+}
+.text-verification{
+font-family: 'semifont';
+font-size: 14px;
+height: 20px;
+width:160px
+}
+.big-text-daniel{
+  font-family: 'semifont';
+  font-size: 26px;
+  color: white;
+  padding: 10px;
+  margin-left: 10px;
+}
+.small-text-daniel{
+    font-family: 'semifont';
+    font-size: 16px;
+    color: white;
+    padding: 20px;
+}
+.pic-jeanette-container {
+display: flex;
+flex-direction: row;
+margin-top: 20px;
+padding: 20px;
+margin-left: 40px;  
+}
+.name-jeanette-verifi-container{
+display: flex;
+flex-direction: column;
+padding-left: 10px;
+}
+.img-jeanette{
+    width: 35px;
+    height: 35px;
+    border-radius: 100%;
+    border: 2px solid white;
+}
+.text-jeanette-name{
+font-family: 'semifont';
+color: hsl(219, 29%, 14%);
+}
+.text-jeanette-verification{
+font-family: 'semifont';
+color: hsl(219, 29%, 14%);
+}
+.big-text-jeanette{
+    font-family: 'semifont';
+    color:hsl(219, 29%, 14%); 
+    padding-left: 20px;
+    padding-bottom:30px;
+    font-size: 30px;
+}
+.small-text-jeanette{
+    font-family: 'semifont';
+    color:hsl(219, 29%, 14%); 
+    padding-left: 20px;
+    padding-right: 20px;
+    font-weight:600;
+}
+.pic-jonathan-container{
+  display: flex;
+  flex-direction: row;
+  margin-top: 20px;
+  padding: 20px;
+  margin-left: 40px;  
+}
+.name-jonathan-verifi-container{
+display: flex;
+  flex-direction: column;
+  padding-left: 10px;
+}
+.img-jonathan{
+ width: 35px;
+    height: 35px;
+    border-radius: 100%;
+    border: none;
+}
+.text-jonathan-name{
+   font-family: 'semifont';
+   color: white;
+}
+.text-jonathan-verification{
+   font-family: 'semifont';
+   color: white;
+}
+.big-text-jonathan{
+    font-family: 'semifont';
+    color: white;
+    padding-left: 20px;
+    padding-bottom:30px;
+    font-size: 30px;
+}
+.small-text-jonathan{
+    color: white;
+    font-family: 'semifont';
+    padding-left: 20px;
+    padding-right: 20px;
+    font-weight:600;
+}
+
+
+.name-patrick-verifi-container {
+    display: flex;
+    flex-direction: column;  
+    padding-left:10px ;
+    color: white;
+     }
+    
+.pic-patrick-container {
+    display: flex;
+    flex-direction: row;  
+    margin-top: 20px;
+    padding: 20px;
+    width: 250px;
+    }
+
+.img-patrick{
+    width: 35px;
+    height: 35px;
+    border-radius: 100%;
+    border: 2px solid hsl(264, 82%, 80%);
+   }
+.text-patrick-name{
+font-family: 'semifont';
+font-size: 16px;
+height: 20px;
+width:160px
+}
+.text-patrick-verification{
+font-family: 'semifont';
+font-size: 14px;
+height: 20px;
+width:160px
+}
+.big-text-patrick{
+  font-family: 'semifont';
+  font-size: 26px;
+  color: white;
+  padding: 10px;
+  margin-left: 10px;
+}
+.small-text-patrick{
+    font-family: 'semifont';
+    font-size: 16px;
+    color: white;
+    padding: 20px;
+}
+
+
+.pic-kira-container{
+display: flex;
+flex-direction: row;
+margin-left: 60px;
+margin-top: 25px;
+padding: 20px;
+}
+.name-kira-verifi-container {
+    display: flex;
+    flex-direction: column;  
+    padding-left:10px ;
+    color: hsl(217, 32%, 27%);
+     }
+.small-text-kira{
+    font-family: 'semifont';
+    font-size: 16px;
+    color: hsl(217, 32%, 27%);
+    padding: 20px;
+    font-weight: 700;
+    
+}
+.big-text-kira{
+  font-family: 'semifont';
+  font-size: 26px;
+  color: hsl(217, 32%, 27%);
+  padding: 10px;
+  margin-left: 10px;
+}
+.text-kira-name{
+   font-family: 'semifont';
+   color: hsl(217, 32%, 27%);
+}
+.text-kira-verification{
+font-family: 'semifont';
+font-size: 14px;
+height: 20px;
+width:160px
+}
+.img-kira{
+    width: 35px;
+    height: 35px;
+    border-radius: 100%;
+    border: 2px solid hsl(264, 82%, 80%);
+   }
